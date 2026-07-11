@@ -1,332 +1,205 @@
-Project : SHE - Spark Her Empoverment 🎯
-Basic Details
-Team Name: Elysia
-Team Members
-Member 1: Jyothika Sasi - College of Engineering Chengannur
-Member 2: Nilofar Fathima - College of Engineering Chengannur
-Hosted Project Link
-[mention your project hosted link here]
+<div align="center">
 
-Project Description
-SHE (Spark Her Empowerment) is a comprehensive digital platform dedicated to empowering women through skill development, mentorship, and career opportunities. The platform provides personalized learning paths, connects women with expert mentors, and facilitates job placements through an integrated ecosystem of courses, assessments, and recruiter connections.
+# SHE 🌸
+### Spark Her Empowerment
 
+*A digital platform empowering women through personalized skill development, mentorship, and career opportunities.*
 
-The Problem statement
+[![Live Demo](https://img.shields.io/badge/demo-live-ec4899?style=for-the-badge)](https://she-women-empowerment-hackathon-elysia.onrender.com)
+[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Made at TinkerHub](https://img.shields.io/badge/Made%20at-TinkerHub-red?style=for-the-badge)](https://tinkerhub.org)
+
+**🔗 [Live Project](https://she-women-empowerment-hackathon-elysia.onrender.com)**
+
+</div>
+
+---
+
+## Basic Details
+
+### Team Name: **Elysia**
+
+### Team Members
+- **Member 1:** Jyothika Sasi — College of Engineering, Chengannur
+- **Member 2:** Nilofar Fathima — College of Engineering, Chengannur
+
+### Hosted Project Link
+🔗 [https://she-women-empowerment-hackathon-elysia.onrender.com](https://she-women-empowerment-hackathon-elysia.onrender.com)
+
+---
+
+## Project Description
+
+**SHE (Spark Her Empowerment)** is a comprehensive digital platform dedicated to empowering women through skill development, mentorship, and career opportunities. The platform provides personalized learning paths, connects women with expert mentors, and facilitates job placements through an integrated ecosystem of courses, assessments, and recruiter connections.
+
+## The Problem Statement
+
 Women, especially from underserved communities, face significant barriers in accessing quality education, professional mentorship, and job opportunities. Traditional learning platforms lack personalized guidance, while mentorship programs are often expensive and inaccessible. Additionally, women re-entering the workforce after career breaks struggle to find opportunities that match their updated skill sets.
 
+## The Solution
 
-The Solution
 SHE addresses these challenges through:
 
-Personalized Skill Assessment: AI-driven tests that evaluate current skills and recommend customized learning paths
+- **Personalized Skill Assessment** — Tests that evaluate current skills and recommend customized learning paths
+- **Diverse Course Catalog** — Free courses in high-demand fields (tech, business, and creative arts like baking, stitching, and beauty)
+- **Expert Mentorship** — Direct connection with industry professionals for guidance and support
+- **Job Matching** — Job recommendations and a built-in application flow based on completed courses and skills
 
-Diverse Course Catalog: Free and affordable courses in high-demand fields (tech, business, creative arts)
+---
 
-Expert Mentorship: Direct connection with industry professionals for guidance and support
+## Technical Details
 
-Job Matching: Intelligent job recommendations based on completed courses and skill assessments
-Technical Details
-Technologies/Components Used
-For Software:
+### Technologies/Components Used
 
-Languages used: Python, HTML, CSS, JavaScript
+**For Software:**
 
-Frameworks used: Flask, Jinja2, SQLAlchemy, Flask-Login
+| Category | Used |
+|---|---|
+| **Languages** | Python, HTML, CSS, JavaScript |
+| **Frameworks** | Flask, Jinja2, SQLAlchemy, Flask-Login |
+| **Libraries** | Flask-SQLAlchemy, Flask-Bcrypt, Flask-SocketIO, Werkzeug, datetime, os, re |
+| **Database** | SQLite |
+| **Server** | Gunicorn (production) |
+| **Tools** | VS Code, Git, GitHub |
+| **Hosting** | Render |
 
-Libraries used: Werkzeug, Flask-SQLAlchemy, datetime, os, re
+**System Requirements:**
+- Python 3.8 or higher
+- Minimum 4GB RAM
+- 500MB free disk space
+- Internet connection (for Google Fonts & live features)
+- Any modern web browser (Chrome / Firefox / Edge)
 
-Tools used: VS Code, Git, SQLite
-For Hardware:
+---
 
-Main components: Standard laptop or desktop computer, Web browser (Chrome / Firefox / Edge)
+## Features
 
-Specifications: Python 3.8 or higher, Minimum 4GB RAM, 500MB free disk space, Internet connection (for loading Google Fonts)
+### 👩 For Women Learners
+- **Skill Assessment** — A short quiz on signup that checks education, interests, and computer skills to personalize your learning path
+- **Explore Courses** — Browse 16+ courses made for women across categories like Bakery, Stitching, Coding, Fashion, and Beauty, filterable by category or level
+- **My Courses** — Personal learning dashboard showing mentor-led courses separately at the top, with progress bars for every enrolled course
+- **Mentor Selection** — Browse verified mentors, view their expertise, and send mentorship requests in one click
+- **Mentor Chat** — Chat directly with your mentor inside each course, with context-aware greetings based on the course
+- **Job Board** — View and apply to job listings posted by recruiters, directly within the platform
+- **Certificates** — Automatically issued upon 100% course completion
 
-Tools required: Python 3.8+, pip (Python package manager), Git (optional, for cloning the repository), Any modern web browser
-Features
-Here's a brief summary of all the features of the SHE platform:
+### 👩‍🏫 For Mentors
+- **Mentor Dashboard** — View active mentees and pending requests at a glance
+- **Request Management** — Accept or decline mentorship requests with one click
+- **Teaching Profile** — Name and subjects displayed to students so they always know who's guiding them
 
-👩 For Women Learners
-Skill Assessment — A short quiz when you first sign up that checks your education, interests, and computer skills to personalise your learning path.
-Explore Courses — Browse 16+ courses made for women across categories like Bakery, Stitching, Coding, Fashion, Beauty, and more. Filter by category or level to find what suits you.
-My Courses — Your personal learning page. Shows courses taught by your mentor separately at the top, and all your other enrolled courses below. Every course has a progress bar so you can see how far you've come.
-Mentor Selection — Browse verified mentors, see their expertise and what subjects they teach, and send them a mentorship request in one click.
-Mentor Chat — Chat directly with your mentor from inside each course. The chat opens with a personalised greeting based on the course you're studying, so help is always in context.
-Job Board — View job listings posted by recruiters and apply to ones that match your skills — all from within the platform.
-Certificates — Finish a course 100% and a certificate is automatically issued to you.
+### 🧑‍💼 For Recruiters
+- **Post Jobs** — Create listings with title, description, location, requirements, and salary range
+- **View Applicants** — See everyone who applied along with their details
+- **Application Status** — Mark applicants as shortlisted, rejected, or hired
 
-👩‍🏫 For Mentors
-Mentor Dashboard — See your active mentees and how many new requests are waiting for you.
-Request Management — Accept or decline mentorship requests from women learners with one click.
-Teaching Profile — Your name and subjects are shown to students on their My Courses page, so they always know who is guiding them and what you teach.
-
-🧑‍💼 For Recruiters
-Post Jobs — Create a job listing with title, description, location, requirements, and salary range.
-View Applicants — See everyone who applied to your job with their details.
-Application Status — Mark applicants as shortlisted, rejected, or hired.
-
-🔐 Security
-Passwords are hashed and never stored as plain text. Every page checks your role before letting you in. Sessions are managed securely with Flask-Login.
-Implementation
-For Software:
-Installation
-[Installation commands - e.g., npm install, pip install -r requirements.txt]
-Run
-[Run commands - e.g., npm start, python app.py]
-For Hardware:
-Components Required
-[List all components needed with specifications]
-
-Circuit Setup
-[Explain how to set up the circuit]
-
-Project Documentation
-For Software:
-Screenshots (Add at least 3)
-![Screenshot1](Add screenshot 1 here with proper name) Add caption explaining what this shows
-
-![Screenshot2](Add screenshot 2 here with proper name) Add caption explaining what this shows
-
-![Screenshot3](Add screenshot 3 here with proper name) Add caption explaining what this shows
-
-Diagrams
-System Architecture:
-
-Architecture Diagram Explain your system architecture - components, data flow, tech stack interaction
-
-Application Workflow:
-
-Workflow Add caption explaining your workflow
-
-For Hardware:
-Schematic & Circuit
-![Circuit](Add your circuit diagram here) Add caption explaining connections
-
-![Schematic](Add your schematic diagram here) Add caption explaining the schematic
-
-Build Photos
-![Team](Add photo of your team here)
-
-![Components](Add photo of your components here) List out all components shown
-
-![Build](Add photos of build process here) Explain the build steps
-
-![Final](Add photo of final product here) Explain the final build
-
-Additional Documentation
-For Web Projects with Backend:
-API Documentation
-Base URL: https://api.yourproject.com
-
-Endpoints
-GET /api/endpoint
-
-Description: [What it does]
-Parameters:
-param1 (string): [Description]
-param2 (integer): [Description]
-Response:
-{
-  "status": "success",
-  "data": {}
-}
-POST /api/endpoint
-
-Description: [What it does]
-Request Body:
-{
-  "field1": "value1",
-  "field2": "value2"
-}
-Response:
-{
-  "status": "success",
-  "message": "Operation completed"
-}
-[Add more endpoints as needed...]
-
-For Mobile Apps:
-App Flow Diagram
-App Flow Explain the user flow through your application
-
-Installation Guide
-For Android (APK):
-
-Download the APK from [Release Link]
-Enable "Install from Unknown Sources" in your device settings:
-Go to Settings > Security
-Enable "Unknown Sources"
-Open the downloaded APK file
-Follow the installation prompts
-Open the app and enjoy!
-For iOS (IPA) - TestFlight:
-
-Download TestFlight from the App Store
-Open this TestFlight link: [Your TestFlight Link]
-Click "Install" or "Accept"
-Wait for the app to install
-Open the app from your home screen
-Building from Source:
-
-# For Android
-flutter build apk
-# or
-./gradlew assembleDebug
-
-# For iOS
-flutter build ios
-# or
-xcodebuild -workspace App.xcworkspace -scheme App -configuration Debug
-For Hardware Projects:
-Bill of Materials (BOM)
-Component	Quantity	Specifications	Price	Link/Source
-Arduino Uno	1	ATmega328P, 16MHz	₹450	[Link]
-LED	5	Red, 5mm, 20mA	₹5 each	[Link]
-Resistor	5	220Ω, 1/4W	₹1 each	[Link]
-Breadboard	1	830 points	₹100	[Link]
-Jumper Wires	20	Male-to-Male	₹50	[Link]
-[Add more...]				
-Total Estimated Cost: ₹[Amount]
-
-Assembly Instructions
-Step 1: Prepare Components
-
-Gather all components listed in the BOM
-Check component specifications
-Prepare your workspace Step 1 Caption: All components laid out
-Step 2: Build the Power Supply
-
-Connect the power rails on the breadboard
-Connect Arduino 5V to breadboard positive rail
-Connect Arduino GND to breadboard negative rail Step 2 Caption: Power connections completed
-Step 3: Add Components
-
-Place LEDs on breadboard
-Connect resistors in series with LEDs
-Connect LED cathodes to GND
-Connect LED anodes to Arduino digital pins (2-6) Step 3 Caption: LED circuit assembled
-Step 4: [Continue for all steps...]
-
-Final Assembly: Final Build Caption: Completed project ready for testing
-
-For Scripts/CLI Tools:
-Command Reference
-Basic Usage:
-
-python script.py [options] [arguments]
-Available Commands:
-
-command1 [args] - Description of what command1 does
-command2 [args] - Description of what command2 does
-command3 [args] - Description of what command3 does
-Options:
-
--h, --help - Show help message and exit
--v, --verbose - Enable verbose output
--o, --output FILE - Specify output file path
--c, --config FILE - Specify configuration file
---version - Show version information
-Examples:
-
-# Example 1: Basic usage
-python script.py input.txt
-
-# Example 2: With verbose output
-python script.py -v input.txt
-
-# Example 3: Specify output file
-python script.py -o output.txt input.txt
-
-# Example 4: Using configuration
-python script.py -c config.json --verbose input.txt
-Demo Output
-Example 1: Basic Processing
-
-Input:
-
-This is a sample input file
-with multiple lines of text
-for demonstration purposes
-Command:
-
-python script.py sample.txt
-Output:
-
-Processing: sample.txt
-Lines processed: 3
-Characters counted: 86
-Status: Success
-Output saved to: output.txt
-Example 2: Advanced Usage
-
-Input:
-
-{
-  "name": "test",
-  "value": 123
-}
-Command:
-
-python script.py -v --format json data.json
-Output:
-
-[VERBOSE] Loading configuration...
-[VERBOSE] Parsing JSON input...
-[VERBOSE] Processing data...
-{
-  "status": "success",
-  "processed": true,
-  "result": {
-    "name": "test",
-    "value": 123,
-    "timestamp": "2024-02-07T10:30:00"
-  }
-}
-[VERBOSE] Operation completed in 0.23s
-Project Demo
-Video
-[Add your demo video link here - YouTube, Google Drive, etc.]
-
-Explain what the video demonstrates - key features, user flow, technical highlights
-
-Additional Demos
-[Add any extra demo materials/links - Live site, APK download, online demo, etc.]
-
-AI Tools Used (Optional - For Transparency Bonus)
-If you used AI tools during development, document them here for transparency:
-
-Tool Used: [e.g., GitHub Copilot, v0.dev, Cursor, ChatGPT, Claude]
-
-Purpose: [What you used it for]
-
-Example: "Generated boilerplate React components"
-Example: "Debugging assistance for async functions"
-Example: "Code review and optimization suggestions"
-Key Prompts Used:
-
-"Create a REST API endpoint for user authentication"
-"Debug this async function that's causing race conditions"
-"Optimize this database query for better performance"
-Percentage of AI-generated code: [Approximately X%]
-
-Human Contributions:
-
-Architecture design and planning
-Custom business logic implementation
-Integration and testing
-UI/UX design decisions
-Note: Proper documentation of AI usage demonstrates transparency and earns bonus points in evaluation!
-
-Team Contributions
-[Name 1]: [Specific contributions - e.g., Frontend development, API integration, etc.]
-[Name 2]: [Specific contributions - e.g., Backend development, Database design, etc.]
-[Name 3]: [Specific contributions - e.g., UI/UX design, Testing, Documentation, etc.]
-License
-This project is licensed under the [LICENSE_NAME] License - see the LICENSE file for details.
-
-Common License Options:
-
-MIT License (Permissive, widely used)
-Apache 2.0 (Permissive with patent grant)
-GPL v3 (Copyleft, requires derivative works to be open source)
+### 🔐 Security
+- Passwords are hashed with Flask-Bcrypt and never stored as plain text
+- Role-based access control on every page
+- Secure session management via Flask-Login
+
+---
+
+## Implementation
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/jyothika-sasi/SHE-women-empowerment-hackathon-elysia.git
+cd SHE-women-empowerment-hackathon-elysia
+
+# Create and activate a virtual environment
+python -m venv venv
+source venv/bin/activate      # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+### Run
+
+```bash
+python app.py
+```
+
+The app will be available at `http://localhost:5000`.
+
+### Deploying on Render
+
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `gunicorn app:app`
+
+---
+
+## Project Documentation
+
+### Screenshots
+
+**Landing Page** — Hero section introducing SHE's mission, with live impact stats (5,284+ women enrolled, 93% job placement rate, 4.9★ average rating, always free).
+
+**Dashboard** — Personalized welcome screen with quick access to Skill Assessment, Book a Mentor, and Browse Jobs, plus recommended courses and available mentors.
+
+**Explore Courses** — Filterable course catalog covering categories like Bakery Management, Stitching & Tailoring, Web Development, Fashion Design, and Hair Dressing & Styling.
+
+**Success Stories** — Real testimonials from women who found jobs and built businesses through the platform.
+
+**Signup Flow** — Role-based account creation, letting users join as a Woman, Mentor, or Recruiter.
+
+*(Add screenshot image files to a `docs/` or `assets/` folder in the repo and reference them here, e.g. `![Dashboard](docs/dashboard.png)`)*
+
+### System Architecture
+
+```
+┌─────────────┐      ┌──────────────┐      ┌─────────────┐
+│   Browser    │ ───▶ │  Flask App    │ ───▶ │   SQLite    │
+│ (HTML/CSS/JS)│ ◀─── │ (Jinja2, ORM) │ ◀─── │  Database   │
+└─────────────┘      └──────────────┘      └─────────────┘
+                             │
+                             ▼
+                   Flask-Login (Sessions)
+                   Flask-Bcrypt (Password Hashing)
+                   Flask-SocketIO (Real-time Chat)
+```
+
+**Data flow:** Users interact with the Flask backend through Jinja2-rendered templates. Flask-Login manages authenticated sessions across the three roles (Woman, Mentor, Recruiter), while Flask-SQLAlchemy handles all database reads/writes to SQLite. Mentor-student chat is powered by Flask-SocketIO for real-time messaging.
+
+---
+
+## Team Contributions
+
+- **Jyothika Sasi** — Backend development (Flask, database design, authentication), deployment on Render
+- **Nilofar Fathima** — Frontend design & UI/UX, course content curation, testing
+
+---
+
+## AI Tools Used
+
+**Tool Used:** Claude (Anthropic)
+
+**Purpose:**
+- Debugging deployment issues on Render (GitHub App permissions, build/start command configuration)
+- Guidance on connecting the GitHub repository to Render's Git provider
+- README documentation generation
+
+**Human Contributions:**
+- Architecture design and planning
+- Core Flask application logic (auth, course enrollment, mentorship, job board)
+- UI/UX design decisions
+- Feature implementation and testing
+
+---
+
+## License
+
+This project is licensed under the MIT License — see the `LICENSE` file for details.
+
+---
+
+<div align="center">
+
 Made with ❤️ at TinkerHub
+by Jyothika Sasi & Nilofar Fathima
+
+</div>
